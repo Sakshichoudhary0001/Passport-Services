@@ -139,6 +139,7 @@ function setRoute(route) {
   const target = `#/${route}`;
   if (window.location.hash === target) {
     state.route = route;
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
     render();
     return;
   }
@@ -1449,6 +1450,7 @@ async function handleRouteChange() {
   }
 
   state.isLoading = false;
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   render();
 }
 
