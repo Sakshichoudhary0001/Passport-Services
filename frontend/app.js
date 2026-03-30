@@ -543,26 +543,8 @@ function renderHomeScreen() {
     <section class="section">
       <div class="section-head">
         <div>
-          <h2 class="section-title">Wireframe snapshots</h2>
-          <p class="section-subtitle">Low-fidelity structure for the mandatory screens, included in-repo as markdown and previewed here.</p>
-        </div>
-        <a class="button-ghost" href="/docs/wireframes.md" target="_blank" rel="noreferrer">Open full wireframes</a>
-      </div>
-      <div class="docs-grid">
-        ${renderWireframePreview("Homepage")}
-        ${renderWireframePreview("Start application")}
-        ${renderWireframePreview("Form page")}
-        ${renderWireframePreview("Document upload")}
-        ${renderWireframePreview("Appointment booking")}
-        ${renderWireframePreview("Confirmation")}
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Assignment artifacts</h2>
-          <p class="section-subtitle">Every required deliverable is documented directly in the repository for quick review.</p>
+          <h2 class="section-title">Submission support</h2>
+          <p class="section-subtitle">All required documentation stays available in-repo without crowding the main landing experience.</p>
         </div>
       </div>
       <div class="docs-grid">
@@ -577,26 +559,6 @@ function renderHomeScreen() {
         ).join("")}
       </div>
     </section>
-  `;
-}
-
-function renderWireframePreview(title) {
-  return `
-    <article class="wireframe-card">
-      <h3 class="wireframe-title">${title}</h3>
-      <div class="wireframe-shell">
-        <div class="wireframe-bar"></div>
-        <div class="wireframe-pill"></div>
-        <div class="wireframe-line is-mid"></div>
-        <div class="wireframe-line is-short"></div>
-        <div class="wireframe-grid">
-          <div class="wireframe-box"></div>
-          <div class="wireframe-box"></div>
-          <div class="wireframe-slot"></div>
-          <div class="wireframe-slot"></div>
-        </div>
-      </div>
-    </article>
   `;
 }
 
