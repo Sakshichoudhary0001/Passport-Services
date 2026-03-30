@@ -1,0 +1,9 @@
+{
+  "name": "passport-application-experience-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Passport application redesign prototype with a custom frontend and mock backend.",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}
